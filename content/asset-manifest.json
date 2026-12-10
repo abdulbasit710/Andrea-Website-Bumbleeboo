@@ -349,18 +349,18 @@
       "bytes": 106804
     },
     {
-      "path": "/assets/video/bumbleboo-trailer.mp4",
-      "title": "Bumbleboo trailer",
+      "path": "/assets/video/bumbleboo-arabic-trailer.mp4",
+      "title": "Bumbleboo Arabic book trailer",
       "usage": "Homepage trailer playback.",
       "origin": "User-supplied video.",
-      "bytes": 75025288
+      "bytes": 21805071
     },
     {
-      "path": "/assets/video/bumbleboo-trailer-poster.jpg",
-      "title": "Bumbleboo trailer poster",
+      "path": "/assets/video/bumbleboo-arabic-trailer-poster.jpg",
+      "title": "Bumbleboo Arabic book trailer poster",
       "usage": "Homepage trailer poster.",
       "origin": "Frame extracted from user-supplied video.",
-      "bytes": 228093,
+      "bytes": 375529,
       "width": 1920,
       "height": 1080
     }

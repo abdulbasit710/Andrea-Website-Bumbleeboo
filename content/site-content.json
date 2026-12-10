@@ -168,11 +168,11 @@
   },
   "video": {
     "heading": "Watch the wonder unfold.",
-    "label": "Bumbleboo Story Trailer",
-    "src": "/assets/video/bumbleboo-trailer.mp4",
-    "poster": "/assets/video/bumbleboo-trailer-poster.jpg",
+    "label": "Bumbleboo Arabic book trailer",
+    "src": "/assets/video/bumbleboo-arabic-trailer.mp4",
+    "poster": "/assets/video/bumbleboo-arabic-trailer-poster.jpg",
     "durationSeconds": 60,
-    "note": "Watch the one-minute Bumbleboo trailer."
+    "note": "Watch the one-minute Bumbleboo Arabic book trailer."
   },
   "reviews": {
     "heading": "Little readers. Big feelings.",
