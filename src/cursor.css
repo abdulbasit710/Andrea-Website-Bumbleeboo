@@ -1,0 +1,19 @@
+/* Native image cursors track the pointer without animation lag. Keep the
+   click hotspot on the bee arrow's tip. Touch screens retain their cursor. */
+@media (hover: hover) and (pointer: fine) {
+  html,
+  body {
+    cursor: url('../public/assets/cursor/bee-cursor.png') 8 4, auto;
+  }
+
+  a,
+  button:not(:disabled),
+  [role='button'],
+  summary,
+  label[for],
+  select,
+  input[type='range'],
+  input[type='submit'] {
+    cursor: url('../public/assets/cursor/bee-cursor-hover.png') 9 5, pointer;
+  }
+}
